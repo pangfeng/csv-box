@@ -18,3 +18,7 @@ console.info(csv('../data/test.csv', json=>console.info(json)));
 you can see [example](https://github.com/pangfeng/csv-box/blob/master/examples/index.html)
 
 github: https://github.com/pangfeng/csv-box
+
+---
+
+Other projects by the same author: [templobe](https://templobe.app) — batch audio transcription on your Mac.
